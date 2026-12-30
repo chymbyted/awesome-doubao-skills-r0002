@@ -10,8 +10,8 @@ Excel/CSV 导入前体检（excel-preflight）：按导入规则检查客户名�
 [安装 Skill](https://github.com/chymbyted/skill-r0002-p70/releases/latest/download/skill.zip)
 ## photo-organizer
 
-photo-organizer 2.0.0：相册整理技能（盘点、去重、清理截屏/小图、按拍摄日期改名与归档，全部可撤销；Python 3.8+，离线可用）。
+离线只读盘点相册：读取照片的拍摄时间与设备信息，按月份汇总照片清单，适合整理手机相册前先摸清情况。
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0002-p85)
+[Skill 仓库](https://github.com/chymbyted/skill-r0002-p97)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0002-p85/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0002-p97/releases/latest/download/skill.zip)
