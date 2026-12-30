@@ -15,3 +15,11 @@ Excel/CSV 导入前体检（excel-preflight）：按导入规则检查客户名�
 [Skill 仓库](https://github.com/chymbyted/skill-r0002-p122)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0002-p122/releases/latest/download/skill.zip)
+
+## docx
+
+Word 文档（.docx/.dotx）创建、编辑、校验与批注技能：docx-js 生成、OOXML 解包编辑、XSD 与修订校验、批注辅助。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0002-p158)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0002-p158/releases/latest/download/skill.zip)
