@@ -10,8 +10,8 @@ Excel/CSV 导入前预检：必填、唯一、类型、范围与枚举校验，�
 [安装 Skill](https://github.com/chymbyted/skill-r0002-p107/releases/latest/download/skill.zip)
 ## photo-organizer
 
-离线只读盘点相册：读取照片的拍摄时间与设备信息，按月份汇总照片清单，适合整理手机相册前先摸清情况。
+离线只读盘点相册、按拍摄月份汇总清单的本地照片整理技能
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0002-p97)
+[Skill 仓库](https://github.com/chymbyted/skill-r0002-p122)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0002-p97/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0002-p122/releases/latest/download/skill.zip)
