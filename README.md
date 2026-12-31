@@ -23,3 +23,11 @@ Word 文档（.docx/.dotx）创建、编辑、校验与批注技能：docx-js �
 [Skill 仓库](https://github.com/chymbyted/skill-r0002-p158)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0002-p158/releases/latest/download/skill.zip)
+
+## xlsx
+
+xlsx：Excel 工作簿（.xlsx/.xlsm/.csv/.tsv）创建、编辑、公式重算与校验技能——openpyxl 读写与样式、LibreOffice 重算公式并检查错误、OOXML 校验。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0002-p266)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0002-p266/releases/latest/download/skill.zip)
